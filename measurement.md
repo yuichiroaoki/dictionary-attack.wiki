@@ -4,9 +4,13 @@ Please input password.
 ⠏crackingno.732320
 found 150201
 ✔ cracking
+
 149.306584ms
 
 # Rust
-Please input password. ⠏crackingno.732320 found 150201 ✔ cracking
+Please input password.
+⠹crackingno.732320
+found 150201
+✔ cracking
 
-850.449791ms
+249.923791ms
